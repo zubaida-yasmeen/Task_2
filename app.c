@@ -5,6 +5,10 @@ int main()
 printf("Welcome to DevOps C App\n");
 return 0;
 greetuser();
+int a,b;
+printf("Enter two numbers to add\n");
+scanf("%d %d",&a,&b);
+printf("Sum: ",add(a,b));
 }
 
 
@@ -19,4 +23,8 @@ void greetUser() {
     printf("Hello, %s! Welcome!\n", name);
 }
 
+int add(int a, int b)
+{
+return a+b;
+}
 
